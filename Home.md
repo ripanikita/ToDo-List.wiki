@@ -1,3 +1,3 @@
-# To-Do List
+# ToDo-List
 
 My first app on ReactJS :)
